@@ -1,7 +1,8 @@
 ## Gold Price Forecasting by Considering Historical Data Periodization
 
 This experiment aims to evaluate the effect of historical data periodization on gold price forecasting performance using the Long Short-Term Memory (LSTM) method.
-Dataset
+
+### Dataset
 
 1.	The main data used is gold price data downloaded from https://www.kaggle.com/datasets/rizkykiky/gold-price-dataset. The dataset used is daily gold price data in US dollars (file name: Daily_US.csv). This dataset consists of 11,626 data points, representing gold prices from December 29, 1978, to July 21, 2023. For research purposes, the dataset was converted into Excel format and renamed hargaemas.xlsx without changing the attribute names and content of the original data. The attributes of this dataset are Date and USD (containing the gold price in US dollars).
 2.	After running the main program code (file name: modifikasiemas28Mei25.ipynb), an Excel file is created containing the RMSE training and RMSE testing values for each iteration, 10 times for each iteration period. The resulting Excel file is named rmse_results.xlsx. This file is not stored in this repository, as it will be created when the program is run.
